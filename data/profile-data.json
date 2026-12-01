@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:16:55.180Z",
+  "generatedAt": "2026-12-01T05:11:05.953Z",
   "login": "123caiji",
   "name": "123caiji",
   "avatar": "https://avatars.githubusercontent.com/u/166346449?v=4",
@@ -9,9 +9,9 @@
   "stars": 24,
   "forks": 1,
   "commits7": 165,
-  "commits30": 575,
-  "totalContributions": 995,
-  "commitsYear": 917,
+  "commits30": 576,
+  "totalContributions": 1001,
+  "commitsYear": 923,
   "prsYear": 9,
   "issuesYear": 2,
   "calendar": {
@@ -1589,7 +1589,11 @@
         ],
         [
           "2026-11-30",
-          25
+          29
+        ],
+        [
+          "2026-12-01",
+          2
         ]
       ]
     ]
@@ -1633,8 +1637,16 @@
       "name": "ai-world",
       "full": "123caiji/ai-world",
       "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "pushedAt": "2026-11-30T14:31:22Z",
+      "pushedAt": "2026-12-01T04:21:01Z",
       "stars": 2,
+      "lang": "JavaScript"
+    },
+    {
+      "name": "123caiji",
+      "full": "123caiji/123caiji",
+      "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
+      "pushedAt": "2026-12-01T00:49:57Z",
+      "stars": 0,
       "lang": "JavaScript"
     },
     {
@@ -1660,14 +1672,6 @@
       "pushedAt": "2026-11-30T11:19:51Z",
       "stars": 1,
       "lang": "Vue"
-    },
-    {
-      "name": "tama",
-      "full": "123caiji/tama",
-      "desc": "Tama · Windows 桌面猫：键帽气泡 + DSH 状态联动 + 数据驱动皮肤（单文件原生 / 零依赖 / 离线）",
-      "pushedAt": "2026-11-30T09:40:51Z",
-      "stars": 1,
-      "lang": "C++"
     }
   ]
 }
