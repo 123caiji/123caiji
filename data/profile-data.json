@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:32:05.493Z",
+  "generatedAt": "2026-12-02T04:51:18.274Z",
   "login": "123caiji",
   "name": "123caiji",
   "avatar": "https://avatars.githubusercontent.com/u/166346449?v=4",
@@ -7,11 +7,11 @@
   "following": 7,
   "repos": 68,
   "stars": 25,
-  "forks": 1,
-  "commits7": 171,
-  "commits30": 568,
-  "totalContributions": 1018,
-  "commitsYear": 940,
+  "forks": 2,
+  "commits7": 155,
+  "commits30": 569,
+  "totalContributions": 1021,
+  "commitsYear": 943,
   "prsYear": 9,
   "issuesYear": 2,
   "calendar": {
@@ -1593,7 +1593,11 @@
         ],
         [
           "2026-12-01",
-          19
+          21
+        ],
+        [
+          "2026-12-02",
+          1
         ]
       ]
     ]
@@ -1634,19 +1638,27 @@
   ],
   "recent": [
     {
+      "name": "ai-world",
+      "full": "123caiji/ai-world",
+      "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
+      "pushedAt": "2026-12-02T02:27:11Z",
+      "stars": 3,
+      "lang": "JavaScript"
+    },
+    {
+      "name": "123caiji",
+      "full": "123caiji/123caiji",
+      "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
+      "pushedAt": "2026-12-01T22:32:07Z",
+      "stars": 0,
+      "lang": "JavaScript"
+    },
+    {
       "name": "awesome-agent-security",
       "full": "123caiji/awesome-agent-security",
       "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
       "pushedAt": "2026-12-01T20:59:02Z",
       "stars": 1,
-      "lang": "JavaScript"
-    },
-    {
-      "name": "ai-world",
-      "full": "123caiji/ai-world",
-      "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "pushedAt": "2026-12-01T20:56:05Z",
-      "stars": 3,
       "lang": "JavaScript"
     },
     {
@@ -1656,14 +1668,6 @@
       "pushedAt": "2026-12-01T05:24:38Z",
       "stars": 1,
       "lang": "Vue"
-    },
-    {
-      "name": "123caiji",
-      "full": "123caiji/123caiji",
-      "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "pushedAt": "2026-12-01T05:11:07Z",
-      "stars": 0,
-      "lang": "JavaScript"
     },
     {
       "name": "dsh-memory-toolkit",
