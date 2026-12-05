@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:09:15.647Z",
+  "generatedAt": "2026-12-05T04:37:16.189Z",
   "login": "123caiji",
   "name": "123caiji",
   "avatar": "https://avatars.githubusercontent.com/u/166346449?v=4",
@@ -8,10 +8,10 @@
   "repos": 68,
   "stars": 25,
   "forks": 2,
-  "commits7": 136,
-  "commits30": 486,
-  "totalContributions": 1046,
-  "commitsYear": 968,
+  "commits7": 118,
+  "commits30": 408,
+  "totalContributions": 1055,
+  "commitsYear": 977,
   "prsYear": 9,
   "issuesYear": 2,
   "calendar": {
@@ -1605,7 +1605,11 @@
         ],
         [
           "2026-12-04",
-          4
+          12
+        ],
+        [
+          "2026-12-05",
+          1
         ]
       ]
     ]
@@ -1646,18 +1650,10 @@
   ],
   "recent": [
     {
-      "name": "awesome-agent-security",
-      "full": "123caiji/awesome-agent-security",
-      "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "pushedAt": "2026-12-04T04:13:25Z",
-      "stars": 1,
-      "lang": "JavaScript"
-    },
-    {
       "name": "ai-world",
       "full": "123caiji/ai-world",
       "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "pushedAt": "2026-12-04T04:12:59Z",
+      "pushedAt": "2026-12-05T02:18:11Z",
       "stars": 3,
       "lang": "JavaScript"
     },
@@ -1665,8 +1661,16 @@
       "name": "123caiji",
       "full": "123caiji/123caiji",
       "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "pushedAt": "2026-12-03T14:20:03Z",
+      "pushedAt": "2026-12-04T12:29:46Z",
       "stars": 0,
+      "lang": "JavaScript"
+    },
+    {
+      "name": "awesome-agent-security",
+      "full": "123caiji/awesome-agent-security",
+      "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
+      "pushedAt": "2026-12-04T04:13:25Z",
+      "stars": 1,
       "lang": "JavaScript"
     },
     {
