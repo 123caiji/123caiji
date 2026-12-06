@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:26:37.347Z",
+  "generatedAt": "2026-12-06T13:21:44.362Z",
   "login": "123caiji",
   "name": "123caiji",
   "avatar": "https://avatars.githubusercontent.com/u/166346449?v=4",
@@ -8,10 +8,10 @@
   "repos": 68,
   "stars": 25,
   "forks": 2,
-  "commits7": 113,
+  "commits7": 111,
   "commits30": 369,
-  "totalContributions": 1070,
-  "commitsYear": 992,
+  "totalContributions": 1078,
+  "commitsYear": 1000,
   "prsYear": 9,
   "issuesYear": 2,
   "calendar": {
@@ -1585,7 +1585,7 @@
       [
         [
           "2026-12-06",
-          2
+          10
         ]
       ]
     ]
@@ -1626,10 +1626,18 @@
   ],
   "recent": [
     {
+      "name": "awesome-agent-security",
+      "full": "123caiji/awesome-agent-security",
+      "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
+      "pushedAt": "2026-12-06T11:50:08Z",
+      "stars": 1,
+      "lang": "JavaScript"
+    },
+    {
       "name": "ai-world",
       "full": "123caiji/ai-world",
       "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "pushedAt": "2026-12-06T03:09:45Z",
+      "pushedAt": "2026-12-06T11:28:35Z",
       "stars": 3,
       "lang": "JavaScript"
     },
@@ -1637,16 +1645,8 @@
       "name": "123caiji",
       "full": "123caiji/123caiji",
       "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "pushedAt": "2026-12-05T19:45:36Z",
+      "pushedAt": "2026-12-06T05:20:45Z",
       "stars": 0,
-      "lang": "JavaScript"
-    },
-    {
-      "name": "awesome-agent-security",
-      "full": "123caiji/awesome-agent-security",
-      "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "pushedAt": "2026-12-05T11:53:44Z",
-      "stars": 1,
       "lang": "JavaScript"
     },
     {
