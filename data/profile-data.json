@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-16T00:16:46.483Z",
+  "generatedAt": "2026-12-16T15:19:48.170Z",
   "login": "123caiji",
   "name": "123caiji",
   "avatar": "https://avatars.githubusercontent.com/u/166346449?v=4",
   "followers": 6,
   "following": 7,
-  "repos": 68,
+  "repos": 69,
   "stars": 26,
   "forks": 2,
-  "commits7": 102,
-  "commits30": 363,
-  "totalContributions": 1215,
-  "commitsYear": 1137,
+  "commits7": 112,
+  "commits30": 369,
+  "totalContributions": 1234,
+  "commitsYear": 1155,
   "prsYear": 9,
   "issuesYear": 2,
   "calendar": {
@@ -1597,7 +1597,7 @@
         ],
         [
           "2026-12-16",
-          0
+          19
         ]
       ]
     ]
@@ -1605,59 +1605,67 @@
   "languages": [
     {
       "name": "JavaScript",
-      "pct": 31.800930252214947
-    },
-    {
-      "name": "Python",
-      "pct": 17.338860995552505
-    },
-    {
-      "name": "HTML",
-      "pct": 14.047899022320362
+      "pct": 29.86933685496025
     },
     {
       "name": "TypeScript",
-      "pct": 12.334158756337722
+      "pct": 17.098694156399887
+    },
+    {
+      "name": "Python",
+      "pct": 16.26772894127257
+    },
+    {
+      "name": "HTML",
+      "pct": 13.179017204417828
     },
     {
       "name": "Rust",
-      "pct": 6.588634145373236
+      "pct": 6.176844511287409
     },
     {
       "name": "C++",
-      "pct": 6.4338808672418075
+      "pct": 6.031763313039196
     },
     {
       "name": "CSS",
-      "pct": 6.016898133597782
+      "pct": 5.9519021739018925
     },
     {
       "name": "Vue",
-      "pct": 3.116430036357342
+      "pct": 3.2450231269611343
     }
   ],
   "recent": [
     {
+      "name": "ai-world",
+      "full": "123caiji/ai-world",
+      "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
+      "pushedAt": "2026-12-16T14:41:01Z",
+      "stars": 4,
+      "lang": "JavaScript"
+    },
+    {
       "name": "awesome-agent-security",
       "full": "123caiji/awesome-agent-security",
       "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "pushedAt": "2026-12-15T22:59:55Z",
+      "pushedAt": "2026-12-16T14:19:18Z",
       "stars": 1,
       "lang": "JavaScript"
     },
     {
-      "name": "ai-world",
-      "full": "123caiji/ai-world",
-      "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "pushedAt": "2026-12-15T22:06:35Z",
-      "stars": 4,
-      "lang": "JavaScript"
+      "name": "typorea",
+      "full": "123caiji/typorea",
+      "desc": "Typorea — a next-generation Markdown editor (MarkText fork)",
+      "pushedAt": "2026-12-16T12:20:38Z",
+      "stars": 0,
+      "lang": "TypeScript"
     },
     {
       "name": "123caiji",
       "full": "123caiji/123caiji",
       "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "pushedAt": "2026-12-15T14:17:57Z",
+      "pushedAt": "2026-12-16T05:29:21Z",
       "stars": 0,
       "lang": "JavaScript"
     },
@@ -1668,14 +1676,6 @@
       "pushedAt": "2026-12-14T09:14:00Z",
       "stars": 0,
       "lang": "JavaScript"
-    },
-    {
-      "name": "kangyang-digital-twin",
-      "full": "123caiji/kangyang-digital-twin",
-      "desc": "kangyang-digital-twin graduation project",
-      "pushedAt": "2026-12-14T04:28:11Z",
-      "stars": 1,
-      "lang": "Vue"
     }
   ]
 }
