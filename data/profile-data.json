@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:27:42.772Z",
+  "generatedAt": "2026-12-23T02:43:24.426Z",
   "login": "123caiji",
   "name": "123caiji",
   "avatar": "https://avatars.githubusercontent.com/u/166346449?v=4",
@@ -8,10 +8,10 @@
   "repos": 69,
   "stars": 27,
   "forks": 2,
-  "commits7": 113,
-  "commits30": 329,
-  "totalContributions": 1321,
-  "commitsYear": 1242,
+  "commits7": 112,
+  "commits30": 328,
+  "totalContributions": 1330,
+  "commitsYear": 1251,
   "prsYear": 9,
   "issuesYear": 2,
   "calendar": {
@@ -1593,7 +1593,11 @@
         ],
         [
           "2026-12-22",
-          9
+          15
+        ],
+        [
+          "2026-12-23",
+          3
         ]
       ]
     ]
@@ -1634,43 +1638,43 @@
   ],
   "recent": [
     {
-      "name": "awesome-agent-security",
-      "full": "123caiji/awesome-agent-security",
-      "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "pushedAt": "2026-12-22T10:08:14Z",
-      "stars": 1,
-      "lang": "JavaScript"
-    },
-    {
       "name": "ai-world",
       "full": "123caiji/ai-world",
       "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "pushedAt": "2026-12-22T08:47:54Z",
+      "pushedAt": "2026-12-23T01:23:48Z",
       "stars": 5,
+      "lang": "JavaScript"
+    },
+    {
+      "name": "awesome-agent-security",
+      "full": "123caiji/awesome-agent-security",
+      "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
+      "pushedAt": "2026-12-23T00:28:55Z",
+      "stars": 1,
       "lang": "JavaScript"
     },
     {
       "name": "123caiji",
       "full": "123caiji/123caiji",
       "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "pushedAt": "2026-12-22T05:09:48Z",
+      "pushedAt": "2026-12-22T18:38:29Z",
       "stars": 0,
       "lang": "JavaScript"
     },
     {
-      "name": "hunt-lab",
-      "full": "123caiji/hunt-lab",
-      "desc": "白名单内的狩猎自动化：只打公开授权靶场（scanme/vulnweb），限速 + 非侵入模板，不扫自有资产。",
-      "pushedAt": "2026-12-20T23:55:00Z",
-      "stars": 0,
-      "lang": "JavaScript"
+      "name": "kangyang-digital-twin",
+      "full": "123caiji/kangyang-digital-twin",
+      "desc": "kangyang-digital-twin graduation project",
+      "pushedAt": "2026-12-22T14:15:18Z",
+      "stars": 1,
+      "lang": "Vue"
     },
     {
-      "name": "typorea",
-      "full": "123caiji/typorea",
-      "desc": "Typorea — a next-generation Markdown editor (MarkText fork)",
-      "pushedAt": "2026-12-16T12:20:38Z",
-      "stars": 0,
+      "name": "dsh-memory-toolkit",
+      "full": "123caiji/dsh-memory-toolkit",
+      "desc": "Memory and token-optimization plugin toolkit for DeepSeek Harness: cross-session knowledge graph memory + five-layer token-saving orchestration.",
+      "pushedAt": "2026-12-22T14:11:30Z",
+      "stars": 5,
       "lang": "TypeScript"
     }
   ]
