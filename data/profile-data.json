@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:28:50.774Z",
+  "generatedAt": "2026-12-26T10:55:44.501Z",
   "login": "123caiji",
   "name": "123caiji",
   "avatar": "https://avatars.githubusercontent.com/u/166346449?v=4",
@@ -8,10 +8,10 @@
   "repos": 69,
   "stars": 27,
   "forks": 2,
-  "commits7": 103,
-  "commits30": 302,
-  "totalContributions": 1372,
-  "commitsYear": 1293,
+  "commits7": 109,
+  "commits30": 308,
+  "totalContributions": 1386,
+  "commitsYear": 1307,
   "prsYear": 9,
   "issuesYear": 2,
   "calendar": {
@@ -1609,7 +1609,7 @@
         ],
         [
           "2026-12-26",
-          1
+          15
         ]
       ]
     ]
@@ -1617,19 +1617,19 @@
   "languages": [
     {
       "name": "JavaScript",
-      "pct": 29.86933685496025
+      "pct": 29.861855445636532
     },
     {
       "name": "TypeScript",
-      "pct": 17.098694156399887
+      "pct": 17.098696723630514
     },
     {
       "name": "Python",
-      "pct": 16.26772894127257
+      "pct": 16.15128915712948
     },
     {
       "name": "HTML",
-      "pct": 13.179017204417828
+      "pct": 13.179017208643753
     },
     {
       "name": "Rust",
@@ -1637,57 +1637,57 @@
     },
     {
       "name": "C++",
-      "pct": 6.031763313039196
+      "pct": 6.15723214036673
     },
     {
       "name": "CSS",
-      "pct": 5.9519021739018925
+      "pct": 5.951902318166131
     },
     {
       "name": "Vue",
-      "pct": 3.2450231269611343
+      "pct": 3.2450232769344405
     }
   ],
   "recent": [
     {
+      "name": "awesome-agent-security",
+      "full": "123caiji/awesome-agent-security",
+      "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
+      "pushedAt": "2026-12-26T09:54:01Z",
+      "stars": 1,
+      "lang": "JavaScript"
+    },
+    {
       "name": "ai-world",
       "full": "123caiji/ai-world",
       "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "pushedAt": "2026-12-26T01:12:50Z",
+      "pushedAt": "2026-12-26T09:29:53Z",
       "stars": 5,
       "lang": "JavaScript"
+    },
+    {
+      "name": "typorea",
+      "full": "123caiji/typorea",
+      "desc": "Typorea — a next-generation Markdown editor (MarkText fork)",
+      "pushedAt": "2026-12-26T09:05:20Z",
+      "stars": 0,
+      "lang": "TypeScript"
     },
     {
       "name": "123caiji",
       "full": "123caiji/123caiji",
       "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "pushedAt": "2026-12-25T18:12:44Z",
+      "pushedAt": "2026-12-26T04:11:29Z",
       "stars": 0,
       "lang": "JavaScript"
     },
     {
-      "name": "awesome-agent-security",
-      "full": "123caiji/awesome-agent-security",
-      "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "pushedAt": "2026-12-25T10:26:37Z",
+      "name": "tama",
+      "full": "123caiji/tama",
+      "desc": "Tama · Windows 桌面猫：键帽气泡 + DSH 状态联动 + 数据驱动皮肤（单文件原生 / 零依赖 / 离线）",
+      "pushedAt": "2026-12-26T03:37:01Z",
       "stars": 1,
-      "lang": "JavaScript"
-    },
-    {
-      "name": "kangyang-digital-twin",
-      "full": "123caiji/kangyang-digital-twin",
-      "desc": "kangyang-digital-twin graduation project",
-      "pushedAt": "2026-12-22T14:15:18Z",
-      "stars": 1,
-      "lang": "Vue"
-    },
-    {
-      "name": "dsh-memory-toolkit",
-      "full": "123caiji/dsh-memory-toolkit",
-      "desc": "Memory and token-optimization plugin toolkit for DeepSeek Harness: cross-session knowledge graph memory + five-layer token-saving orchestration.",
-      "pushedAt": "2026-12-22T14:11:30Z",
-      "stars": 5,
-      "lang": "TypeScript"
+      "lang": "C++"
     }
   ]
 }
