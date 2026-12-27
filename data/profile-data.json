@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:55:44.501Z",
+  "generatedAt": "2026-12-27T06:17:38.481Z",
   "login": "123caiji",
   "name": "123caiji",
   "avatar": "https://avatars.githubusercontent.com/u/166346449?v=4",
@@ -9,9 +9,9 @@
   "stars": 27,
   "forks": 2,
   "commits7": 109,
-  "commits30": 308,
-  "totalContributions": 1386,
-  "commitsYear": 1307,
+  "commits30": 305,
+  "totalContributions": 1396,
+  "commitsYear": 1317,
   "prsYear": 9,
   "issuesYear": 2,
   "calendar": {
@@ -22,36 +22,6 @@
       "#216e39"
     ],
     "weeks": [
-      [
-        [
-          "2025-12-21",
-          0
-        ],
-        [
-          "2025-12-22",
-          0
-        ],
-        [
-          "2025-12-23",
-          0
-        ],
-        [
-          "2025-12-24",
-          0
-        ],
-        [
-          "2025-12-25",
-          18
-        ],
-        [
-          "2025-12-26",
-          0
-        ],
-        [
-          "2025-12-27",
-          0
-        ]
-      ],
       [
         [
           "2025-12-28",
@@ -1609,7 +1579,13 @@
         ],
         [
           "2026-12-26",
-          15
+          21
+        ]
+      ],
+      [
+        [
+          "2026-12-27",
+          4
         ]
       ]
     ]
@@ -1650,20 +1626,36 @@
   ],
   "recent": [
     {
+      "name": "ai-world",
+      "full": "123caiji/ai-world",
+      "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
+      "pushedAt": "2026-12-27T04:49:32Z",
+      "stars": 5,
+      "lang": "JavaScript"
+    },
+    {
+      "name": "123caiji",
+      "full": "123caiji/123caiji",
+      "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
+      "pushedAt": "2026-12-27T03:52:40Z",
+      "stars": 0,
+      "lang": "JavaScript"
+    },
+    {
       "name": "awesome-agent-security",
       "full": "123caiji/awesome-agent-security",
       "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "pushedAt": "2026-12-26T09:54:01Z",
+      "pushedAt": "2026-12-27T00:44:25Z",
       "stars": 1,
       "lang": "JavaScript"
     },
     {
-      "name": "ai-world",
-      "full": "123caiji/ai-world",
-      "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "pushedAt": "2026-12-26T09:29:53Z",
-      "stars": 5,
-      "lang": "JavaScript"
+      "name": "kangyang-digital-twin",
+      "full": "123caiji/kangyang-digital-twin",
+      "desc": "kangyang-digital-twin graduation project",
+      "pushedAt": "2026-12-27T00:01:42Z",
+      "stars": 1,
+      "lang": "Vue"
     },
     {
       "name": "typorea",
@@ -1672,22 +1664,6 @@
       "pushedAt": "2026-12-26T09:05:20Z",
       "stars": 0,
       "lang": "TypeScript"
-    },
-    {
-      "name": "123caiji",
-      "full": "123caiji/123caiji",
-      "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "pushedAt": "2026-12-26T04:11:29Z",
-      "stars": 0,
-      "lang": "JavaScript"
-    },
-    {
-      "name": "tama",
-      "full": "123caiji/tama",
-      "desc": "Tama · Windows 桌面猫：键帽气泡 + DSH 状态联动 + 数据驱动皮肤（单文件原生 / 零依赖 / 离线）",
-      "pushedAt": "2026-12-26T03:37:01Z",
-      "stars": 1,
-      "lang": "C++"
     }
   ]
 }
