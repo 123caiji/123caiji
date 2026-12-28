@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:05:28.440Z",
+  "generatedAt": "2026-12-28T12:58:49.120Z",
   "login": "123caiji",
   "name": "123caiji",
   "avatar": "https://avatars.githubusercontent.com/u/166346449?v=4",
@@ -9,9 +9,9 @@
   "stars": 27,
   "forks": 2,
   "commits7": 109,
-  "commits30": 297,
-  "totalContributions": 1391,
-  "commitsYear": 1312,
+  "commits30": 290,
+  "totalContributions": 1399,
+  "commitsYear": 1320,
   "prsYear": 9,
   "issuesYear": 2,
   "calendar": {
@@ -1589,7 +1589,7 @@
         ],
         [
           "2026-12-28",
-          3
+          11
         ]
       ]
     ]
@@ -1630,11 +1630,27 @@
   ],
   "recent": [
     {
+      "name": "awesome-agent-security",
+      "full": "123caiji/awesome-agent-security",
+      "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
+      "pushedAt": "2026-12-28T11:24:13Z",
+      "stars": 1,
+      "lang": "JavaScript"
+    },
+    {
       "name": "ai-world",
       "full": "123caiji/ai-world",
       "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "pushedAt": "2026-12-28T02:56:04Z",
+      "pushedAt": "2026-12-28T11:13:00Z",
       "stars": 5,
+      "lang": "JavaScript"
+    },
+    {
+      "name": "123caiji",
+      "full": "123caiji/123caiji",
+      "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
+      "pushedAt": "2026-12-28T04:18:01Z",
+      "stars": 0,
       "lang": "JavaScript"
     },
     {
@@ -1643,22 +1659,6 @@
       "desc": "白名单内的狩猎自动化：只打公开授权靶场（scanme/vulnweb），限速 + 非侵入模板，不扫自有资产。",
       "pushedAt": "2026-12-28T00:20:08Z",
       "stars": 0,
-      "lang": "JavaScript"
-    },
-    {
-      "name": "123caiji",
-      "full": "123caiji/123caiji",
-      "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "pushedAt": "2026-12-27T17:42:03Z",
-      "stars": 0,
-      "lang": "JavaScript"
-    },
-    {
-      "name": "awesome-agent-security",
-      "full": "123caiji/awesome-agent-security",
-      "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "pushedAt": "2026-12-27T10:13:56Z",
-      "stars": 1,
       "lang": "JavaScript"
     },
     {
