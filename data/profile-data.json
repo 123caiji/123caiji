@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:06:09.618Z",
+  "generatedAt": "2026-12-28T03:05:28.440Z",
   "login": "123caiji",
   "name": "123caiji",
   "avatar": "https://avatars.githubusercontent.com/u/166346449?v=4",
@@ -10,8 +10,8 @@
   "forks": 2,
   "commits7": 109,
   "commits30": 297,
-  "totalContributions": 1401,
-  "commitsYear": 1322,
+  "totalContributions": 1391,
+  "commitsYear": 1312,
   "prsYear": 9,
   "issuesYear": 2,
   "calendar": {
@@ -1585,7 +1585,11 @@
       [
         [
           "2026-12-27",
-          9
+          14
+        ],
+        [
+          "2026-12-28",
+          3
         ]
       ]
     ]
@@ -1629,8 +1633,24 @@
       "name": "ai-world",
       "full": "123caiji/ai-world",
       "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "pushedAt": "2026-12-27T10:21:18Z",
+      "pushedAt": "2026-12-28T02:56:04Z",
       "stars": 5,
+      "lang": "JavaScript"
+    },
+    {
+      "name": "hunt-lab",
+      "full": "123caiji/hunt-lab",
+      "desc": "白名单内的狩猎自动化：只打公开授权靶场（scanme/vulnweb），限速 + 非侵入模板，不扫自有资产。",
+      "pushedAt": "2026-12-28T00:20:08Z",
+      "stars": 0,
+      "lang": "JavaScript"
+    },
+    {
+      "name": "123caiji",
+      "full": "123caiji/123caiji",
+      "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
+      "pushedAt": "2026-12-27T17:42:03Z",
+      "stars": 0,
       "lang": "JavaScript"
     },
     {
@@ -1642,28 +1662,12 @@
       "lang": "JavaScript"
     },
     {
-      "name": "123caiji",
-      "full": "123caiji/123caiji",
-      "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "pushedAt": "2026-12-27T06:17:39Z",
-      "stars": 0,
-      "lang": "JavaScript"
-    },
-    {
       "name": "kangyang-digital-twin",
       "full": "123caiji/kangyang-digital-twin",
       "desc": "kangyang-digital-twin graduation project",
       "pushedAt": "2026-12-27T00:01:42Z",
       "stars": 1,
       "lang": "Vue"
-    },
-    {
-      "name": "typorea",
-      "full": "123caiji/typorea",
-      "desc": "Typorea — a next-generation Markdown editor (MarkText fork)",
-      "pushedAt": "2026-12-26T09:05:20Z",
-      "stars": 0,
-      "lang": "TypeScript"
     }
   ]
 }
