@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:48:21.119Z",
+  "generatedAt": "2026-12-29T12:24:22.309Z",
   "login": "123caiji",
   "name": "123caiji",
   "avatar": "https://avatars.githubusercontent.com/u/166346449?v=4",
@@ -9,9 +9,9 @@
   "stars": 27,
   "forks": 2,
   "commits7": 109,
-  "commits30": 290,
-  "totalContributions": 1408,
-  "commitsYear": 1329,
+  "commits30": 288,
+  "totalContributions": 1414,
+  "commitsYear": 1335,
   "prsYear": 9,
   "issuesYear": 2,
   "calendar": {
@@ -1593,7 +1593,7 @@
         ],
         [
           "2026-12-29",
-          4
+          10
         ]
       ]
     ]
@@ -1637,7 +1637,7 @@
       "name": "ai-world",
       "full": "123caiji/ai-world",
       "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "pushedAt": "2026-12-29T03:47:45Z",
+      "pushedAt": "2026-12-29T12:04:59Z",
       "stars": 5,
       "lang": "JavaScript"
     },
@@ -1645,7 +1645,7 @@
       "name": "awesome-agent-security",
       "full": "123caiji/awesome-agent-security",
       "desc": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "pushedAt": "2026-12-29T01:52:22Z",
+      "pushedAt": "2026-12-29T10:54:45Z",
       "stars": 1,
       "lang": "JavaScript"
     },
@@ -1653,9 +1653,17 @@
       "name": "123caiji",
       "full": "123caiji/123caiji",
       "desc": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "pushedAt": "2026-12-28T21:53:51Z",
+      "pushedAt": "2026-12-29T05:35:25Z",
       "stars": 0,
       "lang": "JavaScript"
+    },
+    {
+      "name": "kangyang-digital-twin",
+      "full": "123caiji/kangyang-digital-twin",
+      "desc": "kangyang-digital-twin graduation project",
+      "pushedAt": "2026-12-29T05:08:42Z",
+      "stars": 1,
+      "lang": "Vue"
     },
     {
       "name": "hunt-lab",
@@ -1664,14 +1672,6 @@
       "pushedAt": "2026-12-28T00:20:08Z",
       "stars": 0,
       "lang": "JavaScript"
-    },
-    {
-      "name": "kangyang-digital-twin",
-      "full": "123caiji/kangyang-digital-twin",
-      "desc": "kangyang-digital-twin graduation project",
-      "pushedAt": "2026-12-27T00:01:42Z",
-      "stars": 1,
-      "lang": "Vue"
     }
   ]
 }
